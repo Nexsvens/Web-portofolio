@@ -1,0 +1,282 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Roboto;
+    color: #1a1a1a;
+    line-height: 1.6;
+    background-color: #f5f5f5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* Header */
+.header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 2px;
+}
+
+.logo p {
+    font-size: 12px;
+    color: #666;
+    font-weight: 400;
+}
+
+.navigation {
+    display: flex;
+    gap: 40px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-size: 14px;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: #4169E1;
+}
+
+/* Hero Section  */
+.hero {
+    padding: 100px 0;
+    background-color: #ffffff;
+}
+
+.hero-title {
+    font-size: 52px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #1a1a1a;
+    margin-bottom: 40px;
+    max-width: 800px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 12px 28px;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #4169E1;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #3154c2;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #1a1a1a;
+    border: 1px solid #ddd;
+}
+
+.btn-secondary:hover {
+    background-color: #f5f5f5;
+}
+
+.btn-light {
+    background-color: #ffffff;
+    color: #1a1a1a;
+    padding: 14px 32px;
+    font-size: 15px;
+}
+
+.btn-light:hover {
+    background-color: #f0f0f0;
+}
+
+/* Section Tentang Saya */
+.about {
+    padding: 100px 0;
+    background-color: #f5f5f5;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #1a1a1a;
+}
+
+.about-paragraph {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.about-image {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #e0e0e0;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Section Pengalaman */
+.experience {
+    padding: 100px 0;
+    background-color: #ffffff;
+}
+
+.experience-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 60px;
+}
+
+.experience-title {
+    font-size: 36px;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.experience-item {
+    background-color: #f5f5f5;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.experience-item h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.experience-date {
+    font-size: 13px;
+    color: #666;
+    font-weight: 500;
+}
+
+.experience-company {
+    font-size: 14px;
+    color: #4169E1;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.experience-description {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #666;
+}
+
+/* Section Footer*/
+.footer {
+    padding: 120px 0;
+    background-color: #1a1a1a;
+    text-align: center;
+}
+
+.footer-title {
+    font-size: 48px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.footer-subtitle {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #aaa;
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-nav a {
+    text-decoration: none;
+    color: #aaa;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #ffffff;
+}
+
+.footer-nav span {
+    color: #444;
+}
+
+html {
+    scroll-behavior: smooth;
+}
